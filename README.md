@@ -8,4 +8,4 @@ Small Claude skills I build for real chores, at work and at home. Each folder is
 
 Personal details (addresses, names) live in a git-ignored `config.md` in each skill folder. Copy the `config.example.md` next to it to get started.
 
-Maxime Bonnet · Operations, RevOps, GTM tooling
+[Maxime Bonnet](https://github.com/maedbo) · Revenue architect, Paris
